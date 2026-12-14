@@ -1,5 +1,12 @@
 # Chandrasekaran §5.2 independent review
 
+## Manuscripts and source preservation · 13 December 2026
+
+The consolidated v1.6 manuscript and earlier versions are preserved. The catalog identifies directly committed source pairs; older version-1.0/version-1.2 editable source may instead be in their archived packages. No review conclusion or proof status is changed.
+
+[PDF and manuscript catalog](MANUSCRIPTS.md) · [Machine-readable inventory](manuscript_inventory_2026-12-13.json). This reconciliation updates custody and navigation; it does not report a fresh scientific or Lean verification.
+
+
 This repository contains an equation-by-equation review of the causal-diamond finite-dimensionality argument in [Chandrasekaran, *An algebraic quantization of gravity from the null cone*, arXiv:2611.34924v1](https://arxiv.org/abs/2611.34924v1). The review derives the trace implication, checks the boost and spectral inequalities, and gives an infinite-dimensional operator model that isolates the cut-to-uncut identification.
 
 Start with the [consolidated v1.6 manuscript](reviews/v1.6-final/) and the [follow-up attempt to bound (5.38)](reviews/gluing-bound/). Open gluing bounds amplitudes between fixed finite-norm states. On the refined complete-cycle cuts, the doubled preparation has squared norm at least proportional to the cut rank and the signed amplitude has magnitude at least proportional to that rank. The follow-up tests two ways to bound the closed amplitude independently, using a positive gluing functional or the exact two-copy ratio, and records what the focusing calculation still needs to control.

@@ -1,0 +1,90 @@
+{
+  "schema": "research-manuscript-inventory-1",
+  "date": "2026-12-13",
+  "repository": "nousentllc/chandrasekaran-section-5-2-review",
+  "baseline_main": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+  "scope": "The consolidated v1.6 manuscript and earlier versions are preserved. The catalog identifies directly committed source pairs; older version-1.0/version-1.2 editable source may instead be in their archived packages. No review conclusion or proof status is changed.",
+  "entries": [
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.0/Chandrasekaran_2611.34924_RedTeam_v1.0.pdf",
+      "bytes": 234831,
+      "git_blob": "8b6ad62e29abd60e8c35fc0e3f047cc08e6714db",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.2/Chandrasekaran_2611.34924_RedTeam_v1.2.pdf",
+      "bytes": 261326,
+      "git_blob": "15a1204120693b9eea11e819621f97476ab6e11b",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.4/Chandrasekaran_2611.34924_RedTeam_v1.4.pdf",
+      "bytes": 267148,
+      "git_blob": "cf601d2e36294e828dc73af68b2056e45f5b290f",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.4/Chandrasekaran_2611.34924_RedTeam_v1.4.tex",
+      "bytes": 24600,
+      "git_blob": "b61c1b0d6ba98b86ba08d655a21c753c6b2120b9",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.5-final/Finite_closure_v1.5_final.pdf",
+      "bytes": 501870,
+      "git_blob": "363a60954928633d8cebf0facafd5698bc752b22",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.5-final/Finite_closure_v1.5_final.tex",
+      "bytes": 195709,
+      "git_blob": "237a542be4ec83c33f413f19fe5ff8b2fee52144",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.5/Chandrasekaran_2611.34924_RedTeam_v1.5.pdf",
+      "bytes": 357061,
+      "git_blob": "744647f9fb0e5757c8a17fd69d613184560116d9",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.5/Chandrasekaran_2611.34924_RedTeam_v1.5.tex",
+      "bytes": 78633,
+      "git_blob": "a4490bf635b141c684ab0e18bd74697e4a7d72fd",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.6-final/Finite_Closure.pdf",
+      "bytes": 439988,
+      "git_blob": "585f47a3d0e68f8d1b183f85111ad78bd587fdc7",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "d6027fde66c60fcdf4cabf3518311fa5563d220a",
+      "path": "reviews/v1.6-final/Finite_Closure.tex",
+      "bytes": 234363,
+      "git_blob": "16360caf1710ac9a8a26d5c03456291daf90cdcb",
+      "origin": "existing remote"
+    }
+  ],
+  "new_scientific_verification": false
+}
