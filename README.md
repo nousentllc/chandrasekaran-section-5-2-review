@@ -1,5 +1,33 @@
 # Chandrasekaran §5.2 independent review
 
+## Research guide
+
+Reviewed 23 December 2026 · [Source revision 83ca88053](https://github.com/nousentllc/chandrasekaran-section-5-2-review/tree/83ca8805346202ac19366f52472e07e49d6a63f6)
+
+### Manuscript and publication
+
+The [v1.6 preprint](https://doi.org/10.5281/zenodo.24618332) consolidates the review. The [gluing follow-up](reviews/gluing-bound/) investigates the remaining estimate for equation (5.38).
+
+### Findings and implications
+
+On the refined cuts, an eventual bound on the unnormalized signed amplitudes would force finite dimension. This identifies the estimate the argument still needs.
+
+### Verification and Lean coverage
+
+[TraceDim.lean](TraceDim.lean) contains three conditional proofs. The [axiom check](TraceDimCheck.lean) and finite numerical examples have distinct scopes.
+
+### Negative results and counterexamples
+
+Control of open amplitudes between fixed finite-norm states does not give the required uniform estimate when the doubled preparation grows with cut rank.
+
+### Open questions
+
+Can the positive gluing functional or the two-copy ratio supply a rank-independent bound?
+
+### Versions and reproduction
+
+Use the [v1.6 supplement](reviews/v1.6-final/) and its Lean 4.35.0 environment. Compare the [finite examples](reviews/gluing-bound/check_gluing_bound.py) with the analytic hypotheses.
+
 ## Manuscripts and source preservation · 13 December 2026
 
 The consolidated v1.6 manuscript and earlier versions are preserved. The catalog identifies directly committed source pairs; older version-1.0/version-1.2 editable source may instead be in their archived packages. No review conclusion or proof status is changed.
